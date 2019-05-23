@@ -1,0 +1,3 @@
+Welcome to the DiscordBotBase wiki!
+
+Un jour j'expliquerai des choses sur ce code...
